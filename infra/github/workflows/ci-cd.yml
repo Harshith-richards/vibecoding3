@@ -1,0 +1,24 @@
+name: enterprise-platform-ci
+on:
+  push:
+    branches: ["main", "release/*"]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: '8.0.x' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Build Backend
+        run: dotnet build backend/Platform.sln -c Release
+      - name: Build Frontend
+        run: |
+          cd frontend
+          npm ci
+          npm run build
+      - name: Docker Compose Config Check
+        run: docker compose config
