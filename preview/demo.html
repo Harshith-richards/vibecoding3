@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Engineering Platform – Live Preview</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin:0; font-family: Inter, system-ui, sans-serif; background:#020617; color:#e2e8f0; }
+    .nav { display:flex; gap:16px; padding:14px 20px; background:#0f172a; border-bottom:1px solid #1e293b; }
+    .nav a { color:#93c5fd; text-decoration:none; font-weight:600; }
+    .wrap { padding:24px; }
+    .title { font-size:30px; font-weight:800; margin-bottom:12px; }
+    .cards { display:grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap:14px; margin-bottom:20px; }
+    .card { background:#0f172a; border:1px solid #1e293b; border-radius:12px; padding:16px; }
+    .kpi { font-size:12px; opacity:.7; margin-bottom:6px; }
+    .val { font-size:22px; font-weight:700; }
+    table { width:100%; border-collapse:collapse; background:#0b1223; border:1px solid #1e293b; border-radius:10px; overflow:hidden; }
+    th,td { padding:10px 12px; text-align:left; border-bottom:1px solid #1e293b; }
+    th { background:#111827; color:#93c5fd; font-size:12px; text-transform:uppercase; letter-spacing:.06em; }
+    .tag { display:inline-block; padding:3px 8px; border-radius:999px; font-size:12px; background:#14532d; color:#bbf7d0; }
+    .module { margin-top:16px; background:#0f172a; border:1px solid #1e293b; border-radius:12px; padding:16px; }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a href="#">Dashboard</a>
+    <a href="#">Projects</a>
+    <a href="#">BIM Documents</a>
+    <a href="#">Procurement</a>
+    <a href="#">Finance</a>
+  </nav>
+
+  <main class="wrap">
+    <div class="title">CEO Command Center (Preview)</div>
+    <div class="cards">
+      <section class="card"><div class="kpi">Active Mega Projects</div><div class="val">147</div></section>
+      <section class="card"><div class="kpi">Portfolio Risk Index</div><div class="val">0.42</div></section>
+      <section class="card"><div class="kpi">Cost Variance</div><div class="val">+1.7%</div></section>
+    </div>
+
+    <table>
+      <thead><tr><th>Code</th><th>Project</th><th>Status</th><th>Budget</th><th>Region</th></tr></thead>
+      <tbody>
+        <tr><td>AIR-MEGA-01</td><td>Global Airport Expansion</td><td><span class="tag">Active</span></td><td>$125,000,000</td><td>MEA</td></tr>
+        <tr><td>METRO-RED-07</td><td>Metro Red Line</td><td><span class="tag">Tendering</span></td><td>$84,000,000</td><td>APAC</td></tr>
+        <tr><td>DC-HYPER-11</td><td>Hyperscale Data Center Park</td><td><span class="tag">Active</span></td><td>$430,000,000</td><td>EU</td></tr>
+      </tbody>
+    </table>
+
+    <section class="module">
+      <strong>BIM & Document Control</strong>
+      <p>Revision workflow, transmittals, RFI tracking, submittals and clash logs with tenant-segmented metadata indexing.</p>
+    </section>
+  </main>
+</body>
+</html>
